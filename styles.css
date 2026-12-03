@@ -32,3 +32,92 @@ body[data-theme="dark"] .ecosystem-card,body[data-theme="dark"] .products-conten
 body[data-theme="dark"] .principle-icon{background:#292823;border-color:var(--line)}
 body[data-theme="dark"] .footer-mark{color:var(--ink)}
 @media(max-width:620px){body[data-theme="dark"] .nav{background:var(--paper)}}
+
+
+/* Mobile layout repair — prevent intrinsic content from widening the viewport. */
+@media (max-width: 760px) {
+  .hero-main,
+  .hero-side,
+  .hero-bottom,
+  .ecosystem-card,
+  .intro-content,
+  .products-content,
+  .principles-content,
+  .contact-content {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .hero-side,
+  .ecosystem-card {
+    width: 100%;
+  }
+  .hero h1 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+  .hero h1 em {
+    display: block;
+    max-width: 100%;
+    font-size: clamp(48px, 10.8vw, 78px);
+    line-height: .98;
+    overflow-wrap: anywhere;
+  }
+  .hero-bottom {
+    width: 100%;
+  }
+  .hero-copy {
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+}
+@media (max-width: 620px) {
+  .hero-main { padding-top: 42px; }
+  .hero h1 {
+    font-size: clamp(58px, 12.2vw, 82px);
+    line-height: .96;
+    letter-spacing: -.075em;
+  }
+  .hero h1 em {
+    font-size: clamp(47px, 10.4vw, 70px);
+    letter-spacing: -.045em;
+    line-height: 1;
+  }
+  .hero-bottom {
+    align-items: center;
+    gap: 12px;
+  }
+  .hero-copy {
+    max-width: none;
+    font-size: 14px;
+  }
+  .round-link {
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+  }
+  .ecosystem-card {
+    min-height: 340px;
+    padding-inline: 20px;
+  }
+  .ecosystem-word {
+    font-size: clamp(43px, 10vw, 54px);
+    overflow-wrap: anywhere;
+  }
+  .products-content {
+    width: 100%;
+  }
+  .product-row,
+  .product-name {
+    min-width: 0;
+  }
+  .product-name h3,
+  .product-name p {
+    overflow-wrap: anywhere;
+  }
+}
+/* Clip only accidental paint overflow; layout above must remain within the viewport. */
+html, body { max-width: 100%; }
+@supports (overflow: clip) {
+  body { overflow-x: clip; }
+}
