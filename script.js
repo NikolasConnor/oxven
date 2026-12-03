@@ -43,7 +43,7 @@ function applyTheme(theme){
  themeButton.querySelector(".theme-label").textContent=dark?"LIGHT":"DARK";
  themeButton.querySelector(".theme-icon").textContent=dark?"☼":"◐";
  themeButton.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");
- document.querySelector('meta[name="theme-color"]').setAttribute("content",dark?"#201b1a":"#f6f1e9");
+ document.querySelector('meta[name="theme-color"]').setAttribute("content",dark?"#1e211d":"#f3eee5");
 }
 const savedTheme=localStorage.getItem("oxven-theme");
 applyTheme(savedTheme==="dark"?"dark":"light");
