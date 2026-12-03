@@ -121,3 +121,35 @@ html, body { max-width: 100%; }
 @supports (overflow: clip) {
   body { overflow-x: clip; }
 }
+
+
+/* Tablet / compact desktop: keep the editorial hero from colliding. */
+@media (min-width: 761px) and (max-width: 1100px) {
+  .header { gap: 18px; }
+  .nav { gap: clamp(12px, 1.7vw, 20px); }
+  .nav a, .header-link { font-size: 11px; }
+  .header-actions { gap: 12px; }
+  .hero {
+    min-height: auto;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 42px;
+    padding-bottom: 76px;
+  }
+  .hero-main {
+    padding-top: clamp(58px, 8vh, 88px);
+    max-width: 820px;
+  }
+  .hero h1 {
+    max-width: 100%;
+    font-size: clamp(68px, 9vw, 100px);
+    line-height: .94;
+    overflow-wrap: normal;
+  }
+  .hero-bottom { max-width: 620px; }
+  .hero-side {
+    justify-self: start;
+    width: min(100%, 560px);
+    padding-top: 0;
+  }
+  .ecosystem-card { min-height: 420px; }
+}
