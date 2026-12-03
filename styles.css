@@ -299,3 +299,6 @@ body[data-theme="dark"] .products-content .product-name h3{color:#f3eee5}
  .contact-link{font-size:24px}
 }
 @media(prefers-reduced-motion:reduce){.ecosystem-card,.product-row{transition:none!important}}
+
+@media(min-width:1051px){.hero.section-grid{grid-template-columns:minmax(125px,.62fr) minmax(0,1.9fr) minmax(260px,.92fr)}}
+@media(min-width:701px) and (max-width:1050px){.hero.section-grid{grid-template-columns:115px minmax(0,1fr)}}
