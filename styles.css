@@ -67,3 +67,113 @@ body[data-theme="dark"] .round-link:hover{background:var(--accent);border-color:
 .contact-coming{cursor:default;border:0;padding:0;margin:42px 0 0;color:var(--accent);font-family:var(--serif);font-size:clamp(24px,3vw,36px);font-style:italic}
 body[data-theme="dark"] .product-glyph{background:color-mix(in srgb,var(--accent) 13%,var(--paper));border-color:color-mix(in srgb,var(--accent) 28%,var(--line))}
 @media(max-width:620px){.hero-mark{width:100px;height:100px}.product-row{grid-template-columns:42px minmax(0,1fr) 15px}.product-glyph{width:36px;height:36px;border-radius:12px}.product-glyph svg{width:20px;height:20px}.product-family{font-size:8px}.contact-coming{margin-top:32px}}
+
+
+/* OXVEN — quiet minimalism direction */
+:root{
+  --paper:#f7f7f5;
+  --ink:#1d1d1f;
+  --muted:#777773;
+  --line:#deded9;
+  --accent:#1d1d1f;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);letter-spacing:-.012em}
+.site-shell{max-width:1440px;padding:0 7.2vw}
+.header{height:82px;border-color:var(--line)}
+.brand-lockup{gap:0}
+.brand-symbol{display:none}
+.wordmark{font-size:21px;font-weight:650;letter-spacing:-1.1px}
+.wordmark-period{color:var(--ink)}
+.nav{gap:32px}
+.nav a,.header-link{font-size:12px;font-weight:500;color:#555550}
+.nav a:hover,.header-link:hover{color:var(--ink)}
+.header-actions{gap:18px}
+.theme-switch{border:0;padding:7px 0;color:var(--muted)}
+.theme-switch:hover{background:none;border:0;transform:none;color:var(--ink)}
+.theme-icon{color:var(--ink)}
+.language-switch{font-family:var(--sans);font-size:11px}
+.hero{min-height:690px;padding:58px 0 90px;grid-template-columns:1fr}
+.hero-meta{grid-column:1;flex-direction:row;align-items:center}
+.hero-main{padding-top:112px;max-width:1060px}
+.hero-kicker{font-size:17px;font-weight:500;letter-spacing:-.025em;color:var(--muted);margin-bottom:28px}
+.hero h1{font-size:clamp(76px,10.2vw,142px);line-height:.98;letter-spacing:-.085em;font-weight:650;max-width:1000px}
+h1 em,h2 em{font-family:var(--sans);font-style:normal;font-weight:500;color:var(--muted);letter-spacing:-.075em}
+.hero-bottom{margin-top:48px;max-width:780px}
+.hero-copy{font-size:17px;line-height:1.55;color:var(--muted);max-width:500px;letter-spacing:-.02em}
+.round-link{width:42px;height:42px;border-color:var(--line);color:var(--ink)}
+.round-link:hover{background:var(--ink);color:var(--paper)}
+.hero-side{display:none}
+.intro,.products,.principles,.contact{padding:112px 0;border-color:var(--line)}
+.section-grid{grid-template-columns:minmax(130px,.55fr) minmax(0,2.45fr);column-gap:5vw}
+.section-label .eyebrow{color:var(--muted)}
+.label-line{background:var(--ink);width:28px}
+.intro-content h2,.section-heading h2,.principles h2{font-size:clamp(52px,6.6vw,88px);line-height:1.02;letter-spacing:-.075em;font-weight:600}
+.intro-columns{margin-top:42px;gap:7%;max-width:850px}
+.intro-columns p,.section-heading>p{font-size:15px;line-height:1.7;letter-spacing:-.015em}
+.section-heading{margin-bottom:54px}
+.section-heading>p{max-width:280px;color:var(--muted)}
+.product-row{grid-template-columns:minmax(0,1fr) 150px 20px;gap:20px;padding:28px 0}
+.product-glyph{display:none}
+.product-family{font:10px var(--sans);letter-spacing:.015em;color:var(--muted);margin-bottom:8px}
+.product-name h3{font-size:25px;font-weight:600;letter-spacing:-.045em}
+.product-name p{font-size:13px;color:var(--muted)}
+.product-status{font:10px var(--sans);letter-spacing:0;color:var(--muted)}
+.product-arrow{color:var(--ink)}
+.product-row:hover{padding-left:0;padding-right:0;background:transparent}
+.product-row:hover .product-arrow{transform:translate(3px,-3px)}
+.principles-content h2{margin-bottom:56px}
+.principle-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 56px}
+.principle-grid article{padding-top:16px;border-color:var(--line)}
+.principle-grid article>span{color:var(--muted);font:11px var(--sans)}
+.principle-grid h3{font-size:20px;font-weight:600;letter-spacing:-.04em;margin:28px 0 9px}
+.principle-grid p{font-size:14px;line-height:1.65;color:var(--muted);max-width:280px}
+.contact-content .eyebrow{color:var(--muted)}
+.contact h2{font-size:clamp(60px,8vw,108px);font-weight:600;letter-spacing:-.08em}
+.contact-link{border:0;font:500 19px var(--sans);color:var(--ink);padding:0;margin-top:38px}
+.contact-note{font-size:12px;color:var(--muted)}
+.footer{border-color:var(--line);min-height:92px}
+.footer-lockup .brand-symbol{display:none}
+.footer-mark{font-size:18px}
+.footer-copy,.footer-year{font-size:11px;color:var(--muted)}
+.back-top{font:11px var(--sans);letter-spacing:0}
+::selection{background:#d8d8d3;color:var(--ink)}
+body[data-theme="dark"]{--paper:#171717;--ink:#f5f5f2;--muted:#a1a19b;--line:#393936;--accent:#f5f5f2}
+body[data-theme="dark"] .nav a,body[data-theme="dark"] .header-link{color:#c6c6c0}
+body[data-theme="dark"] .theme-switch{color:var(--muted)}
+body[data-theme="dark"] .theme-icon{color:var(--ink)}
+body[data-theme="dark"] .round-link{border-color:var(--line)}
+body[data-theme="dark"] .round-link:hover{background:var(--ink);color:var(--paper)}
+body[data-theme="dark"] .product-row:hover{background:transparent}
+@media(max-width:850px){
+ .site-shell{padding:0 5vw}
+ .hero{min-height:620px}
+ .hero-main{padding-top:105px}
+ .section-grid{grid-template-columns:120px minmax(0,1fr)}
+ .intro,.products,.principles,.contact{padding:88px 0}
+}
+@media(max-width:620px){
+ .site-shell{padding:0 22px}
+ .header{height:70px}
+ .hero{min-height:570px;padding:28px 0 65px}
+ .hero-main{padding-top:100px}
+ .hero h1{font-size:clamp(58px,13.8vw,88px);line-height:1.01}
+ .hero-kicker{font-size:14px}
+ .hero-copy{font-size:15px}
+ .section-grid{display:block}
+ .intro,.products,.principles,.contact{padding:72px 0}
+ .section-label{margin-bottom:38px}
+ .intro-content h2,.section-heading h2,.principles h2{font-size:clamp(44px,11vw,68px)}
+ .intro-columns{display:block}
+ .intro-columns p{margin-bottom:18px}
+ .product-row{grid-template-columns:minmax(0,1fr) 16px;gap:12px;padding:22px 0}
+ .product-status{display:none}
+ .product-name h3{font-size:22px}
+ .product-name p{font-size:12px}
+ .principle-grid{grid-template-columns:1fr 1fr;gap:30px 20px}
+ .principle-grid h3{margin-top:22px}
+ .contact h2{font-size:clamp(52px,12vw,80px)}
+ .footer{padding:22px 0}
+}
