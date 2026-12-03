@@ -35,3 +35,20 @@ menuButton.addEventListener("click",()=>{const open=menuButton.getAttribute("ari
 nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{nav.classList.remove("is-open");menuButton.setAttribute("aria-expanded","false");}));
 document.getElementById("year").textContent=new Date().getFullYear();
 setLanguage("en");
+
+const themeButton=document.querySelector(".theme-switch");
+function applyTheme(theme){
+ document.body.dataset.theme=theme;
+ const dark=theme==="dark";
+ themeButton.querySelector(".theme-label").textContent=dark?"LIGHT":"DARK";
+ themeButton.querySelector(".theme-icon").textContent=dark?"☼":"◐";
+ themeButton.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");
+ document.querySelector('meta[name="theme-color"]').setAttribute("content",dark?"#201b1a":"#f6f1e9");
+}
+const savedTheme=localStorage.getItem("oxven-theme");
+applyTheme(savedTheme==="dark"?"dark":"light");
+themeButton.addEventListener("click",()=>{
+ const next=document.body.dataset.theme==="dark"?"light":"dark";
+ localStorage.setItem("oxven-theme",next);
+ applyTheme(next);
+});
